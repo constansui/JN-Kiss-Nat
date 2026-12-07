@@ -1,8 +1,8 @@
 # JN Kiss Nat — Project License
 
-**Copyright © 2026 angelus. All rights reserved except as expressly permitted below.**
+**Copyright © 2026 Constansui. All rights reserved except as expressly permitted below.**
 
-This license applies to the original work created by angelus for the **JN Kiss Nat** submod for **Just Natsuki**.
+This license applies to the original work created by Constansui for the **JN Kiss Nat** submod for **Just Natsuki**.
 
 ## Permissions
 
@@ -17,11 +17,11 @@ You may:
 
 When redistributing **JN Kiss Nat**, you must:
 
-* Credit **angelus** as the original author.
+* Credit **Constansui** as the original author.
 * Include this license.
 * Keep the original copyright and attribution notices.
 
-For modified versions, you may credit yourself for your modifications, but **angelus must remain credited as the original author of JN Kiss Nat**. Your modifications must remain under this same license.
+For modified versions, you may credit yourself for your modifications, but **Constansui must remain credited as the original author of JN Kiss Nat**. Your modifications must remain under this same license.
 
 ## Restrictions
 
@@ -38,7 +38,7 @@ This license only applies to material created and owned by angelus. Third-party 
 
 ## Disclaimer
 
-**JN Kiss Nat IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND.**
+**JN KISS NAT IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND.**
 
 The author does not guarantee that the submod will be error-free, compatible with every version or system, or preserve your files or save data.
 
@@ -54,4 +54,4 @@ Violation of this license automatically terminates the permissions granted under
 
 **JN Kiss Nat — A Submod For Just Natsuki!**
 
-Copyright © 2026 angelus.
+Copyright © 2026 Constansui.
