@@ -1,4 +1,4 @@
-# JN-Kiss-Nat
+# 💋 JN-Kiss-Nat
 A submod for the DDLC mod Just Natsuki, dedicated to adding a special feature for players in the love tier and over 500 headpats. Now you can kiss Natsuki all you want with only a click!
 
 ## ❓ About The Submod
