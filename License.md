@@ -2,7 +2,7 @@
 
 **Copyright © 2026 angelus. All rights reserved except as expressly permitted below.**
 
-This license applies to the original work created by Constansui for the **JN Kiss Nat** submod for **Just Natsuki**.
+This license applies to the original work created by angelus for the **JN Kiss Nat** submod for **Just Natsuki**.
 
 ## Permissions
 
