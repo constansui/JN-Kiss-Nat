@@ -31,6 +31,6 @@ This is a **BIG** but here; some of you (especially the new ones to Just Natsuki
 2. Once downloaded, unzip the compressed folder.
 3. Open the decompressed folder; you'll find another folder named `JN-Kiss-Nat`.
 4. Copy the `JN-Kiss-Nat` folder and paste it inside the `submods` folder.
-    - If you don't know where it is or don't have it, get in the Just Natsuki folder (where the `DDLC.exe` app is), open the `game` folder, make a new folder called `usbmods`.
+    - If you don't know where it is or don't have it, get in the Just Natsuki folder (where the `DDLC.exe` app is), open the `game` folder, make a new folder called `submods`.
 5. Paste the previously copied `JN-Kiss-Nat` folder inside.
 6. Run the game and check it out!
